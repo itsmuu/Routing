@@ -1,0 +1,6 @@
+{
+  "name": "Ruang TKJ — Modul & Simulator Routing",
+  "description": "Platform pembelajaran terstruktur Teknik Komputer dan Jaringan untuk memahami routing dari fundamental, desain topologi, static routing, hingga dynamic routing OSPF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
